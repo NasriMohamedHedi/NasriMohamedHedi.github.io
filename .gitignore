@@ -1,0 +1,15 @@
+
+# Dependencies
+/node_modules
+
+# Build artifacts
+/dist
+/build
+
+# IDE files
+.idea/
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
